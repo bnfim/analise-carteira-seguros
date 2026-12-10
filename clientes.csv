@@ -1,0 +1,21 @@
+id_cliente,nome,idade,cidade,estado,sexo
+C001,Ana Silva,32,Salvador,BA,F
+C002,Carlos Souza,45,Salvador,BA,M
+C003,Marina Lima,28,Feira de Santana,BA,F
+C004,Joao Santos,51,Recife,PE,M
+C005,Pedro Costa,37,Salvador,BA,M
+C006,Luciana Alves,42,Aracaju,SE,F
+C007,Rafael Melo,29,Maceio,AL,M
+C008,Beatriz Rocha,35,Salvador,BA,F
+C009,Marcos Silva,55,Recife,PE,M
+C010,Juliana Costa,26,Salvador,BA,F
+C011,Felipe Santos,39,Fortaleza,CE,M
+C012,Camila Oliveira,31,Salvador,BA,F
+C013,Ricardo Lima,48,Aracaju,SE,M
+C014,Fernanda Alves,27,Salvador,BA,F
+C015,Gustavo Rocha,44,Recife,PE,M
+C016,Paula Mendes,36,Salvador,BA,F
+C017,Daniel Souza,53,Maceio,AL,M
+C018,Renata Silva,30,Salvador,BA,F
+C019,Bruno Costa,41,Fortaleza,CE,M
+C020,Patricia Lima,34,Salvador,BA,F

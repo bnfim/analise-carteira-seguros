@@ -1,0 +1,19 @@
+id_sinistro,id_apolice,data_sinistro,tipo_sinistro,valor_solicitado,status
+S001,A001,2026-02-14,Colisao,4200,Aprovado
+S002,A003,2026-02-20,Colisao,6800,Aprovado
+S003,A005,2026-03-03,Furto,5200,Negado
+S004,A007,2026-03-18,Colisao,3100,Aprovado
+S005,A008,2026-03-22,Doenca,12000,Aprovado
+S006,A010,2026-03-28,Colisao,7600,Em analise
+S007,A012,2026-04-02,Furto,4800,Aprovado
+S008,A014,2026-04-08,Colisao,3900,Aprovado
+S009,A015,2026-04-15,Doenca,18500,Aprovado
+S010,A017,2026-04-21,Colisao,2700,Negado
+S011,A019,2026-05-02,Colisao,9200,Aprovado
+S012,A021,2026-05-10,Doenca,14500,Aprovado
+S013,A023,2026-05-16,Colisao,8300,Em analise
+S014,A025,2026-05-29,Furto,6100,Aprovado
+S015,A003,2026-06-02,Colisao,5400,Aprovado
+S016,A008,2026-06-08,Doenca,22000,Em analise
+S017,A012,2026-06-15,Colisao,4700,Aprovado
+S018,A019,2026-06-22,Furto,7500,Negado
