@@ -2,7 +2,7 @@
 
 Projeto de análise de dados em R sobre uma carteira de seguros fictícia, com bases de **clientes**, **apólices** e **sinistros**. O objetivo é avaliar a composição da carteira, o comportamento dos sinistros e a relação entre prêmio anual e valores solicitados.
 
-**Relatório completo (9 páginas):** [publicação no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7510530905602568192/)
+**Relatório completo (9 páginas):** [Análise da Carteira de Seguros.pdf](https://github.com/user-attachments/files/36167525/Analise.da.Carteira.de.Seguros.pdf)
 
 ## Dados
 
